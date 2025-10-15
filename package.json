@@ -1,0 +1,31 @@
+{
+  "name": "cmd-mcp",
+  "version": "0.1.0",
+  "description": "Minimal MCP server exposing a Windows cmd tool.",
+  "type": "module",
+  "main": "dist/index.js",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "cmd",
+    "windows"
+  ],
+  "author": "Guangxiang Chen",
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.1.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.7.5",
+    "tsx": "^4.16.2",
+    "typescript": "^5.6.3"
+  }
+}
